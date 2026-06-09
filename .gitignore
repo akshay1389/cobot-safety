@@ -1,0 +1,6 @@
+env/
+__pycache__/
+cobot_safety.egg-info
+*.egg-info/
+dist/
+build/
